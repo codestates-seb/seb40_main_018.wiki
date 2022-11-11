@@ -6,6 +6,21 @@
 ## 팀원
 
 ## 문서
+<html>
+<body>
+<!--StartFragment--><!DOCTYPE html>
+
+월 | 화 | 수 | 목 | 금
+-- | -- | -- | -- | --
+11/14 | 11/15 | 11/16 | 11/17 | 11/18
+11/21 | 11/22 | 11/23 | 11/24 | 11/25
+11/28 | 11/29 | 11/30 | 12/1 | 12/2
+12/5 | 12/6 |   |   |  
+
+<!--EndFragment-->
+</body>
+</html>
+
 ### 산출물
 
 * [Requirements Specification](https://github.com/codestates-seb/seb40_main_018/wiki/Requirements-specification)
