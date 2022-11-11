@@ -32,7 +32,7 @@ BE 김은진 | BE 유현아 | BE 임원용 | FE 김은서 | FE 김예린 | FE �
 </body>
 </html>
 
-### 산출물
+## 산출물
 
 * [Requirements Specification](https://github.com/codestates-seb/seb40_main_018/wiki/Requirements-specification)
 * [mockup](https://www.figma.com/file/dncKWTgiN85C3bdj9tiS3w/Danim?node-id=0%3A1)
