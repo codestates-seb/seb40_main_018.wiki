@@ -16,7 +16,7 @@ BE 김은진 | BE 유현아 | BE 임원용 | FE 김은서 | FE 김예린 | FE �
 </body>
 </html>
 
-## 문서
+## 데일리 스크럼
 <html>
 <body>
 <!--StartFragment--><!DOCTYPE html>
