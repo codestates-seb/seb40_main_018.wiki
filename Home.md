@@ -23,7 +23,7 @@ BE 김은진 | BE 유현아 | BE 임원용 | FE 김은서 | FE 김예린 | FE �
 
 월 | 화 | 수 | 목 | 금
 -- | -- | -- | -- | --
-11/14 | [11/15](https://github.com/codestates-seb/seb40_main_018/wiki/2022.11.15-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 11/16 | 11/17 | 11/18
+11/14 | [11/15](https://github.com/codestates-seb/seb40_main_018/wiki/2022.11.15-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [11/16](https://github.com/codestates-seb/seb40_main_018/wiki/2022.11.16-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 11/17 | 11/18
 11/21 | 11/22 | 11/23 | 11/24 | 11/25
 11/28 | 11/29 | 11/30 | 12/1 | 12/2
 12/5 | 12/6 |   |   |  
