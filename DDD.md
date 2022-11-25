@@ -46,12 +46,11 @@
 [[[2019] DDD Lite@Spring.md](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a210e0b0-8fc8-4a12-9454-d162737f3ace/2019_DDD_LiteSpring.md)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a210e0b0-8fc8-4a12-9454-d162737f3ace/2019_DDD_LiteSpring.md)
 
 ### 이벤트 스토밍
+![image](https://user-images.githubusercontent.com/102038283/203921077-3d6d0c99-d612-4c26-9107-feed97f9b24c.png)
 
-![DDD 1차.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ffa6b42e-23b9-4e33-a711-7b868b72aef1/DDD_1%EC%B0%A8.png)
 
 ### 애그리거트 정의
 
-![image](https://user-images.githubusercontent.com/102038283/203921077-3d6d0c99-d612-4c26-9107-feed97f9b24c.png)
 ![image](https://user-images.githubusercontent.com/102038283/203921103-60becfb4-567d-4e1f-800e-a62b4f913e0a.png)
 ![image](https://user-images.githubusercontent.com/102038283/203921126-83fadf58-1da2-4f3d-83a5-9df6265eda1f.png)
 ![image](https://user-images.githubusercontent.com/102038283/203921151-351a3a71-f920-4663-be56-c1540769a4b4.png)
