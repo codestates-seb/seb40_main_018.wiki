@@ -8,7 +8,7 @@
 <body>
 <!--StartFragment--><!DOCTYPE html>
 
-BE 김은진 | BE 유현아 | BE 임원용 | FE 김은서 | FE 김예린 | FE 방예린
+BE 김은진 | BE 유현아 | BE 임원용 | FE 김은서 | FE 김예린 | FE 방혜민
 -- | -- | -- | -- | -- | --
   |   |   |   |   |  
 
