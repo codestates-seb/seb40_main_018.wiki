@@ -1,4 +1,4 @@
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3579eaab-5d50-4801-9b71-04fc1b18251f/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447450-3be5cabd-fc86-4856-bcc1-a9d3fe428969.png)
 
 # 기능 요구사항
 
@@ -8,7 +8,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ea0f3eba-33a3-466e-bb7f-a4f8c4622747/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447460-3ae6afc5-b0fc-4071-8484-e222ffdc41e9.png)
 
 ### 요구사항 명
 
@@ -26,7 +26,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ac1ab77c-5b56-4d15-8fee-5291e14408a2/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447470-38b818ac-d50c-4eda-9e5f-a42aa048f3aa.png)
 
 ### 요구사항 명
 
@@ -43,7 +43,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/82ec91ba-a84f-423d-b87e-e89ff61be808/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447481-620ba00f-cdd2-4979-9001-ff1b63cb6380.png)
 
 ### 요구사항 명
 
@@ -63,7 +63,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5f4bd82b-8220-4cc3-9d6a-3ec5a1157408/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447490-8ae904df-b42b-4730-9663-c6f1ca5ff743.png)
 
 ### 요구사항 명
 
@@ -84,7 +84,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/db536e6d-fa12-4733-9b2c-b4e7c06dd385/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447500-1d1f01db-1f37-4ecf-ba16-852125f0a1d8.png)
 
 ### 요구사항 명
 
@@ -115,7 +115,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9c7e4e59-21f1-4d6e-8253-dfbd89bb0c42/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447512-73cd455e-177a-4dd3-bac1-a9f196723f87.png)
 
 ### 요구사항 명
 
@@ -144,7 +144,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/90c351e1-f8fb-479b-a705-a1bee7400570/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447526-c6f0b2f9-1f70-4800-9d70-4e8ef18abc62.png)
 
 ### 요구사항 명
 
@@ -164,7 +164,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aff486a7-b52c-436f-9c0c-9e74eef27c14/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447536-801b9efc-b57c-4d22-b77d-81294280da0d.png)
 
 ### 요구사항 명
 
@@ -193,7 +193,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9ff7d3ef-4190-4099-b037-951c4a78f838/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447542-f64c8067-5d3d-4861-876f-331525ad14b7.png)
 
 ### 요구사항 명
 
@@ -214,7 +214,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9a0438b4-b688-419c-a529-04a0050f1442/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447550-937630f2-6e9d-4c39-8273-4b84803086ef.png)
 
 ### 요구사항 명
 
@@ -237,7 +237,7 @@
 
 ### 화면
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3de42b74-84ac-4a98-887b-a7914fcaee9b/Untitled.png)
+![image](https://user-images.githubusercontent.com/102038283/205447558-910b7906-713d-48a9-8f62-8bfb781d0f5f.png)
 
 ### 요구사항 명
 
